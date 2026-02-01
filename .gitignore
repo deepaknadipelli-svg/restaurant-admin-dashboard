@@ -1,0 +1,10 @@
+# Ignore dependencies
+node_modules/
+
+# Ignore env files
+.env
+.env.local
+
+# Ignore build outputs
+build/
+dist/
